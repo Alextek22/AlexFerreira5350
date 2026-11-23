@@ -1,0 +1,191 @@
+/* Mandatory task */
+/* 2. Define new typography styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  background-color: #f4f6f9;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Trebuchet MS', sans-serif;
+  color: #0d47a1;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 42px;
+}
+
+h2 {
+  font-size: 30px;
+  text-transform: uppercase;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+}
+
+/* 3. Define new styles for buttons and links */
+a {
+  color: #1565c0;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #002171;
+  text-decoration: underline;
+}
+
+button,
+.btn,
+input[type="submit"] {
+  background-color: #1565c0;
+  color: white;
+  border: 2px solid #1565c0;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover,
+.btn:hover,
+input[type="submit"]:hover {
+  background-color: #0d47a1;
+  border-color: #0d47a1;
+}
+
+button:active,
+.btn:active,
+input[type="submit"]:active {
+  background-color: #002171;
+  transform: scale(0.98);
+}
+
+/* 4. Update the spacing and layout of elements */
+#about,
+#resume,
+#portfolio {
+  padding-top: 60px;
+  padding-bottom: 60px;
+  margin-bottom: 20px;
+}
+
+#about .content,
+#resume .resume-item,
+#portfolio .portfolio-wrap {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* 5. Update the styles of 2 selected website components */
+.scroll-top,
+.back-to-top {
+  background-color: #1565c0 ;
+  border: 2px solid white ;
+  border-radius: 8px ;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3) ;
+}
+
+#header,
+.header {
+  background-color: #0d1b2a ;
+  border-right: 3px solid #1565c0;
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+@media (min-width: 992px) {
+  .main,
+  main,
+  #main {
+    margin-left: 130px ;
+  }
+}
+
+/* Complementary task */
+/* 1. Update the styles of the two lists */
+#services ul {
+  list-style: none;
+  padding-left: 10px;
+}
+
+#services ul li::before {
+  content: "✓ ";
+  color: #1565c0;
+  font-weight: bold;
+}
+
+#services ul ul,
+#services ol ul {
+  background-color: #e3f2fd;
+  padding: 10px 20px;
+  margin-top: 5px;
+  border-left: 3px solid #1565c0;
+}
+
+#services ul ul li::before,
+#services ol ul li::before {
+  content: "• ";
+  color: #0d47a1;
+}
+
+#services ol {
+  list-style: none;
+  counter-reset: my-counter;
+  padding-left: 10px;
+}
+
+#services ol li {
+  counter-increment: my-counter;
+  margin-bottom: 8px;
+}
+
+#services ol li::before {
+  content: counter(my-counter) ". ";
+  color: #1565c0;
+  font-weight: bold;
+}
+
+/* 2. Update the table style */
+#services table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+#services table th {
+  background-color: #0d47a1;
+  color: white;
+}
+
+#services table th,
+#services table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #cccccc;
+}
+
+#services table tr:nth-child(even) {
+  background-color: #e3f2fd;
+}
+
+#services table tr:hover {
+  background-color: #bbdefb;
+}
+
+/* Fix sidebar overlapping content */
+body {
+  padding-left: 50px ;
+}
+
+#header,
+.header {
+  width: 100px ;
+  left: 0 ;
+}
