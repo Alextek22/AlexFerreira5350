@@ -52,6 +52,7 @@
         <li><a href="#portfolio"><i class="bi bi-images navicon"></i><span>Portfolio</span></a></li>
         <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i><span>Services</span></a></li>
         <li><a href="#contact"><i class="bi bi-envelope navicon"></i><span>Contact</span></a></li>
+        <li><a href="#progress"><i class="bi bi-bar-chart-line navicon"></i> Progress</a></li>
       </ul>
     </nav>
 
@@ -90,8 +91,12 @@
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="about-shapes">
+        <div class="shape-circle"></div>
+         <div class="shape-triangle"></div>
+      </div>
 
-        <div class="row gy-4 justify-content-center">
+       <div class="row gy-4 justify-content-center">
           <div class="col-lg-4">
             <img src="assets\img\images.jpg" class="img-fluid" alt="">
           </div>
@@ -284,7 +289,9 @@
 
     <div class="row portfolio-container">
 
-  <!-- Projeto 1: Gráfico 2D da função seno (LW 3) -->
+    
+
+  <!-- 1 (LW 3) -->
   <div class="col-lg-4 col-md-6 portfolio-item">
     <div class="portfolio-wrap">
       <img src="assets/img/matlab_lw3_sinx.jpg" class="img-fluid" alt="MATLAB 2D plot of the trigonometric function f1(x) = sin(x) over the [-pi, pi] interval">
@@ -295,7 +302,7 @@
     </div>
   </div>
 
-  <!-- Projeto 2: Gráficos especializados de notas de estudantes (LW 3) -->
+  <!-- 2 (LW 3) -->
   <div class="col-lg-4 col-md-6 portfolio-item">
     <div class="portfolio-wrap">
       <img src="assets/img/matlab_lw3_students.jpg" class="img-fluid" alt="MATLAB bar chart of student exam scores and discrete stem plot of student averages">
@@ -306,7 +313,7 @@
     </div>
   </div>
 
-  <!-- Projeto 3: Superfícies 3D (LW 4) -->
+  <!--3D (LW 4) -->
   <div class="col-lg-4 col-md-6 portfolio-item">
     <div class="portfolio-wrap">
       <img src="assets/img/matlab_lw4_3d_surfaces.jpg" class="img-fluid" alt="MATLAB 3D surface plots of f(x,y) = 1 - 2x^2 - 3y^2 and f(x,y) = sin(|x+y|/20)*exp(-|x+y|)">
@@ -329,7 +336,7 @@
         <h2>Services</h2>
       </div><!-- End Section Title -->
 
-      <!-- 1. Tabela 4x3 de Serviços -->
+      
 <div class="table-responsive mb-4">
   <table class="table table-bordered table-striped">
     <thead>
@@ -359,13 +366,13 @@
   </table>
 </div>
 
-<!-- 2. Lista Não Ordenada (Tecnologias) com Lista Aninhada -->
+
 <div class="row">
   <div class="col-md-6">
     <h4>Technologies & Tools Used</h4>
     <ul>
       <li>Frontend Web Technologies
-        <!-- Lista aninhada (mínimo 2 itens) -->
+        
         <ul>
           <li>HTML5 (Semantic tags, tables, media)</li>
           <li>CSS3 & Bootstrap Framework</li>
@@ -376,7 +383,7 @@
     </ul>
   </div>
 
-  <!-- 3. Lista Ordenada (Etapas do 1º serviço) -->
+  
   <div class="col-md-6">
     <h4>Stages for Personal Website Development</h4>
     <ol>
@@ -388,8 +395,7 @@
 </div>
 
 <div class="row mt-4">
-  <!-- 1. Vídeo local com tag <video> -->
-  <div class="col-lg-4 mb-3">
+ <div class="col-lg-4 mb-3">
     <h5>Work Process Preview</h5>
     <video width="100%" controls>
       <source src="assets/media/typing.mp4" type="video/mp4">
@@ -397,7 +403,7 @@
     </video>
   </div>
 
-  <!-- 2. Vídeo do YouTube com tag <iframe> (URL /embed/) -->
+  
   <div class="col-lg-4 mb-3">
     <h5>Featured Tutorial</h5>
     <div class="ratio ratio-16x9">
@@ -410,7 +416,7 @@
     </div>
   </div>
 
-  <!-- 3. Áudio local com tag <audio> -->
+ 
   <div class="col-lg-4 mb-3">
     <h5>Focus Timer Sound</h5>
     <audio controls style="width: 100%;">
@@ -499,7 +505,93 @@
 
     </section><!-- /Contact Section -->
 
+    <!-- LW10 -->
+    <!-- 1. -->
+    <section id="progress" class="section">
+      <div class="container">
+        <h2>User Competency Progress</h2>
+
+        <!-- 3. -->
+        <div class="progress-summary">
+          <div class="summary-box">
+            <h3>Total XP</h3>
+            <p class="xp-value">310 XP</p>
+          </div>
+          <div class="summary-box">
+            <h3>Level</h3>
+            <p class="xp-value">Level 4</p>
+          </div>
+          <div class="summary-box">
+            <h3>Rank</h3>
+            <p class="xp-value">Professional</p>
+          </div>
+        </div>
+
+        <!-- 4. -->
+        <div class="xp-bar-box">
+          <p>Progress to next level: 75% (310 / 400 XP)</p>
+          <div class="xp-bar">
+            <div class="xp-bar-fill"></div>
+          </div>
+        </div>
+
+        <!-- 5. -->
+        <div class="stats-box">
+          <p>Total skills: 6</p>
+          <p>Completed skills: 2</p>
+          <p>Completed percentage: 33%</p>
+        </div>
+
+        <!-- 2. -->
+        <div class="kanban-board">
+          <div class="kanban-col">
+            <h3>Planned</h3>
+            <div class="skill-card">
+              <h4>JavaScript DOM</h4>
+              <p>Status: Planned</p>
+              <p>60 XP</p>
+            </div>
+            <div class="skill-card">
+              <h4>API Integration</h4>
+              <p>Status: Planned</p>
+              <p>50 XP</p>
+            </div>
+          </div>
+
+          <div class="kanban-col">
+            <h3>In Progress</h3>
+            <div class="skill-card">
+              <h4>CSS Grid</h4>
+              <p>Status: In Progress</p>
+              <p>55 XP</p>
+            </div>
+            <div class="skill-card">
+              <h4>CSS Animations</h4>
+              <p>Status: In Progress</p>
+              <p>45 XP</p>
+            </div>
+          </div>
+
+          <div class="kanban-col">
+            <h3>Completed</h3>
+            <div class="skill-card">
+              <h4>HTML5</h4>
+              <p>Status: Completed</p>
+              <p>50 XP</p>
+            </div>
+            <div class="skill-card">
+              <h4>GitHub Pages</h4>
+              <p>Status: Completed</p>
+              <p>50 XP</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
+
+
 
   <footer id="footer" class="footer position-relative light-background">
     <div class="container">
