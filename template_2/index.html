@@ -436,6 +436,8 @@
         <h2>Contact</h2>
       </div><!-- End Section Title -->
 
+      
+
       <div class="container" data-aos="fade" data-aos-delay="100">
 
         <div class="row gy-4">
@@ -467,42 +469,73 @@
 
           </div>
 
+          <!-- LW11 -->
           <div class="col-lg-8">
-            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
-              <div class="row gy-4">
+            <form id="contactForm" class="lw-form" novalidate>
+              <div class="row gy-3">
 
                 <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  <label for="firstName" class="form-label">First name</label>
+                  <input type="text" id="firstName" name="firstName" class="form-control">
+                  <span id="firstNameErr" class="err-msg"></span>
                 </div>
 
-                <div class="col-md-6 ">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                <div class="col-md-6">
+                  <label for="lastName" class="form-label">Last name</label>
+                  <input type="text" id="lastName" name="lastName" class="form-control">
+                  <span id="lastNameErr" class="err-msg"></span>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email address</label>
+                  <input type="email" id="email" name="email" class="form-control">
+                  <span id="emailErr" class="err-msg"></span>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone number (+370 6xx xxxxx)</label>
+                  <input type="text" id="phone" name="phone" class="form-control" placeholder="+370 6xx xxxxx">
+                  <span id="phoneErr" class="err-msg"></span>
                 </div>
 
                 <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                  <label for="address" class="form-label">Address</label>
+                  <input type="text" id="address" name="address" class="form-control">
+                  <span id="addressErr" class="err-msg"></span>
                 </div>
 
-                <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                <div class="col-md-4">
+                  <label for="r1" class="form-label">Rating 1 (1-10)</label>
+                  <input type="number" id="r1" name="rating1" class="form-control" min="1" max="10">
+                  <span id="r1Err" class="err-msg"></span>
                 </div>
 
-                <div class="col-md-12 text-center">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">Your message has been sent. Thank you!</div>
+                <div class="col-md-4">
+                  <label for="r2" class="form-label">Rating 2 (1-10)</label>
+                  <input type="number" id="r2" name="rating2" class="form-control" min="1" max="10">
+                  <span id="r2Err" class="err-msg"></span>
+                </div>
 
-                  <button type="submit">Send Message</button>
+                <div class="col-md-4">
+                  <label for="r3" class="form-label">Rating 3 (1-10)</label>
+                  <input type="number" id="r3" name="rating3" class="form-control" min="1" max="10">
+                  <span id="r3Err" class="err-msg"></span>
+                </div>
+
+                <div class="col-md-12 text-center mt-3">
+                  <button type="submit" id="submitBtn" class="btn btn-primary" disabled>Submit</button>
+                  <button type="button" id="clearBtn" class="btn btn-secondary">Clear</button>
                 </div>
 
               </div>
             </form>
-          </div><!-- End Contact Form -->
 
-        </div>
+            <div id="output" class="lw-output"></div>
+            <div id="avgOutput" class="lw-avg"></div>
+          </div>
+          
 
-      </div>
-
+        
     </section><!-- /Contact Section -->
 
     <!-- LW10 -->
@@ -636,10 +669,10 @@
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS File -->
+   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+   <script src="assets/js/custom.js"></script>
 
 </body>
 
-</html>
+</html> 
