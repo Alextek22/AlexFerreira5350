@@ -538,90 +538,37 @@
         
     </section><!-- /Contact Section -->
 
-    <!-- LW10 -->
-    <!-- 1. -->
-    <section id="progress" class="section">
-      <div class="container">
-        <h2>User Competency Progress</h2>
+    <!-- LW 12 -->
+  <section id="progress" class="section">
+  <div class="container">
+    <h2>User Competency Progress</h2>
 
-        <!-- 3. -->
-        <div class="progress-summary">
-          <div class="summary-box">
-            <h3>Total XP</h3>
-            <p class="xp-value">310 XP</p>
-          </div>
-          <div class="summary-box">
-            <h3>Level</h3>
-            <p class="xp-value">Level 4</p>
-          </div>
-          <div class="summary-box">
-            <h3>Rank</h3>
-            <p class="xp-value">Professional</p>
-          </div>
-        </div>
+    <div id="lw12-stats">
+      <p>Total XP: <span id="totalXp">0</span></p>
+      <p>Level: <span id="levelValue">1</span></p>
+      <p>Rank: <span id="rankValue">Beginner</span></p>
+      <progress id="xpProgress" value="0" max="50"></progress>
+      <p>Total skills: <span id="totalSkills">0</span></p>
+      <p>Completed skills: <span id="completedSkills">0</span></p>
+      <p>Completed percentage: <span id="completedPercent">0</span>%</p>
+    </div>
 
-        <!-- 4. -->
-        <div class="xp-bar-box">
-          <p>Progress to next level: 75% (310 / 400 XP)</p>
-          <div class="xp-bar">
-            <div class="xp-bar-fill"></div>
-          </div>
-        </div>
-
-        <!-- 5. -->
-        <div class="stats-box">
-          <p>Total skills: 6</p>
-          <p>Completed skills: 2</p>
-          <p>Completed percentage: 33%</p>
-        </div>
-
-        <!-- 2. -->
-        <div class="kanban-board">
-          <div class="kanban-col">
-            <h3>Planned</h3>
-            <div class="skill-card">
-              <h4>JavaScript DOM</h4>
-              <p>Status: Planned</p>
-              <p>60 XP</p>
-            </div>
-            <div class="skill-card">
-              <h4>API Integration</h4>
-              <p>Status: Planned</p>
-              <p>50 XP</p>
-            </div>
-          </div>
-
-          <div class="kanban-col">
-            <h3>In Progress</h3>
-            <div class="skill-card">
-              <h4>CSS Grid</h4>
-              <p>Status: In Progress</p>
-              <p>55 XP</p>
-            </div>
-            <div class="skill-card">
-              <h4>CSS Animations</h4>
-              <p>Status: In Progress</p>
-              <p>45 XP</p>
-            </div>
-          </div>
-
-          <div class="kanban-col">
-            <h3>Completed</h3>
-            <div class="skill-card">
-              <h4>HTML5</h4>
-              <p>Status: Completed</p>
-              <p>50 XP</p>
-            </div>
-            <div class="skill-card">
-              <h4>GitHub Pages</h4>
-              <p>Status: Completed</p>
-              <p>50 XP</p>
-            </div>
-          </div>
-        </div>
+    <div class="row">
+      <div class="col-md-4">
+        <h4>Planned</h4>
+        <div id="planned-cards"></div>
       </div>
-    </section>
-
+      <div class="col-md-4">
+        <h4>In Progress</h4>
+        <div id="in-progress-cards"></div>
+      </div>
+      <div class="col-md-4">
+        <h4>Completed</h4>
+        <div id="completed-cards"></div>
+      </div>
+    </div>
+  </div>
+</section>
   </main>
 
 
@@ -669,6 +616,7 @@
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/lw12.js"></script>
    <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
    <script src="assets/js/custom.js"></script>
